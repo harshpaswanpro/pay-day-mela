@@ -1,0 +1,19 @@
+# Settings for the pay plans. Rupee amounts are assumptions: change them to your city's rates.
+data: data/days.csv.gz
+flat_rate: 40             # Rs per parcel; also sets the budget every plan must match
+petrol_per_km: 2.47       # Rs 111 a litre at 45 km a litre
+road_factor: 1.3          # roads are longer than straight lines
+guarantee_hours: 8        # hours a rider must be out to earn the guaranteed minimum
+hard_day_share: 0.6       # a day is "hard" if take-home pay is under this share of a typical day
+fit: {city: Chongqing, months: [5, 6, 7]}
+tests:
+  later: {city: Chongqing, months: [8, 9, 10]}
+  other_city: {city: Yantai, months: [5, 6, 7, 8, 9, 10]}
+milestones: [[15, 60], [25, 100]]   # parcels in a day, extra Rs
+search:
+  per_km: [0, 1, 2, 3, 4, 5, 6, 8]
+  guarantee: [0, 300, 325, 350, 375, 400, 425, 450, 475, 500]
+  most_strong_riders_may_lose: 0.04
+strong_riders: {share: 0.25, min_days: 20}
+vehicle: {rent_per_week: 1800, rent_per_day: 300}
+seed: 7
