@@ -1,0 +1,777 @@
+{
+ "hard_line": 368,
+ "budget_per_parcel": 40,
+ "plans": {
+  "flat": {
+   "name": "Flat per parcel",
+   "per_parcel": 40.0,
+   "per_km": 0.0,
+   "guarantee": 0.0,
+   "milestones": []
+  },
+  "milestones": {
+   "name": "Bonus milestones",
+   "per_parcel": 36.85,
+   "per_km": 0.0,
+   "guarantee": 0.0,
+   "milestones": [
+    [
+     15,
+     60
+    ],
+    [
+     25,
+     100
+    ]
+   ]
+  },
+  "distance": {
+   "name": "Parcel plus distance",
+   "per_parcel": 33.04,
+   "per_km": 5.0,
+   "guarantee": 0.0,
+   "milestones": []
+  },
+  "chosen": {
+   "name": "Daily minimum",
+   "per_parcel": 38.38,
+   "per_km": 0,
+   "guarantee": 450,
+   "milestones": []
+  }
+ },
+ "groups": {
+  "fit": {
+   "flat": {
+    "days": 21557,
+    "riders": 544,
+    "hard_days": 0.2288,
+    "cost": 0.0,
+    "strong_riders": 0.0,
+    "far_day_pay": 0.406,
+    "typical_day": 613,
+    "topped_up": 0.0
+   },
+   "milestones": {
+    "days": 21557,
+    "riders": 544,
+    "hard_days": 0.2633,
+    "cost": 0.0,
+    "strong_riders": 0.0224,
+    "far_day_pay": 0.365,
+    "typical_day": 621,
+    "topped_up": 0.0
+   },
+   "distance": {
+    "days": 21557,
+    "riders": 544,
+    "hard_days": 0.1988,
+    "cost": 0.0,
+    "strong_riders": -0.0375,
+    "far_day_pay": 0.606,
+    "typical_day": 610,
+    "topped_up": 0.0
+   },
+   "chosen": {
+    "days": 21557,
+    "riders": 544,
+    "hard_days": 0.1053,
+    "cost": -0.0,
+    "strong_riders": -0.037,
+    "far_day_pay": 0.513,
+    "typical_day": 587,
+    "topped_up": 0.1929
+   }
+  },
+  "later": {
+   "flat": {
+    "days": 28691,
+    "riders": 1026,
+    "hard_days": 0.2376,
+    "cost": 0.0,
+    "strong_riders": 0.0,
+    "far_day_pay": 0.418,
+    "typical_day": 589,
+    "topped_up": 0.0
+   },
+   "milestones": {
+    "days": 28691,
+    "riders": 1026,
+    "hard_days": 0.2781,
+    "cost": -0.0019,
+    "strong_riders": 0.0196,
+    "far_day_pay": 0.378,
+    "typical_day": 598,
+    "topped_up": 0.0
+   },
+   "distance": {
+    "days": 28691,
+    "riders": 1026,
+    "hard_days": 0.217,
+    "cost": -0.0124,
+    "strong_riders": -0.0172,
+    "far_day_pay": 0.6,
+    "typical_day": 581,
+    "topped_up": 0.0
+   },
+   "chosen": {
+    "days": 28691,
+    "riders": 1026,
+    "hard_days": 0.1096,
+    "cost": -0.0012,
+    "strong_riders": -0.0321,
+    "far_day_pay": 0.502,
+    "typical_day": 563,
+    "topped_up": 0.2048
+   }
+  },
+  "other_city": {
+   "flat": {
+    "days": 9520,
+    "riders": 140,
+    "hard_days": 0.213,
+    "cost": 0.0,
+    "strong_riders": 0.0,
+    "far_day_pay": 0.278,
+    "typical_day": 663,
+    "topped_up": 0.0
+   },
+   "milestones": {
+    "days": 9520,
+    "riders": 140,
+    "hard_days": 0.2478,
+    "cost": 0.0083,
+    "strong_riders": 0.0282,
+    "far_day_pay": 0.238,
+    "typical_day": 663,
+    "topped_up": 0.0
+   },
+   "distance": {
+    "days": 9520,
+    "riders": 140,
+    "hard_days": 0.1218,
+    "cost": 0.0478,
+    "strong_riders": -0.028,
+    "far_day_pay": 0.494,
+    "typical_day": 705,
+    "topped_up": 0.0
+   },
+   "chosen": {
+    "days": 9520,
+    "riders": 140,
+    "hard_days": 0.1466,
+    "cost": -0.0136,
+    "strong_riders": -0.039,
+    "far_day_pay": 0.327,
+    "typical_day": 632,
+    "topped_up": 0.1518
+   }
+  }
+ },
+ "fewer_hard_days": {
+  "fit": 0.54,
+  "later": 0.539,
+  "other_city": 0.312
+ },
+ "range": {
+  "later": [
+   0.502,
+   0.573
+  ],
+  "other_city": [
+   0.188,
+   0.431
+  ]
+ },
+ "easing_off": [
+  {
+   "fewer_parcels": 0.1,
+   "cost_per_parcel": 0.0095
+  },
+  {
+   "fewer_parcels": 0.2,
+   "cost_per_parcel": 0.0192
+  },
+  {
+   "fewer_parcels": 0.3,
+   "cost_per_parcel": 0.0291
+  }
+ ],
+ "staying_out": 0.0101,
+ "other_settings": {
+  "petrol_half": {
+   "fewer_hard_days": 0.614,
+   "plan": {
+    "name": "Daily minimum",
+    "per_parcel": 38.37656871520964,
+    "per_km": 0,
+    "guarantee": 450,
+    "milestones": []
+   },
+   "strong_riders": -0.0321,
+   "cost": -0.0012
+  },
+  "petrol_double": {
+   "fewer_hard_days": 0.428,
+   "plan": {
+    "name": "Daily minimum",
+    "per_parcel": 38.37656871520964,
+    "per_km": 0,
+    "guarantee": 450,
+    "milestones": []
+   },
+   "strong_riders": -0.0321,
+   "cost": -0.0012
+  },
+  "hard_line_50": {
+   "fewer_hard_days": 0.623,
+   "plan": {
+    "name": "Distance plus minimum",
+    "per_parcel": 36.34062366210151,
+    "per_km": 2,
+    "guarantee": 400,
+    "milestones": []
+   },
+   "strong_riders": -0.0248,
+   "cost": -0.0055
+  },
+  "hard_line_70": {
+   "fewer_hard_days": 0.061,
+   "plan": {
+    "name": "Distance plus minimum",
+    "per_parcel": 35.821782160151585,
+    "per_km": 3,
+    "guarantee": 0,
+    "milestones": []
+   },
+   "strong_riders": -0.0103,
+   "cost": -0.0074
+  },
+  "hours_6": {
+   "fewer_hard_days": 0.61,
+   "plan": {
+    "name": "Daily minimum",
+    "per_parcel": 38.356925927050746,
+    "per_km": 0,
+    "guarantee": 425,
+    "milestones": []
+   },
+   "strong_riders": -0.0325,
+   "cost": -0.0006
+  },
+  "hours_10": {
+   "fewer_hard_days": 0.383,
+   "plan": {
+    "name": "Daily minimum",
+    "per_parcel": 38.39692310446585,
+    "per_km": 0,
+    "guarantee": 500,
+    "milestones": []
+   },
+   "strong_riders": -0.032,
+   "cost": -0.0024
+  }
+ },
+ "search": [
+  {
+   "per_km": 0,
+   "guarantee": 0,
+   "hard_days": 0.2288,
+   "strong_riders": 0.0
+  },
+  {
+   "per_km": 0,
+   "guarantee": 300,
+   "hard_days": 0.2321,
+   "strong_riders": -0.0074
+  },
+  {
+   "per_km": 0,
+   "guarantee": 325,
+   "hard_days": 0.2341,
+   "strong_riders": -0.0106
+  },
+  {
+   "per_km": 0,
+   "guarantee": 350,
+   "hard_days": 0.236,
+   "strong_riders": -0.0145
+  },
+  {
+   "per_km": 0,
+   "guarantee": 375,
+   "hard_days": 0.2376,
+   "strong_riders": -0.0192
+  },
+  {
+   "per_km": 0,
+   "guarantee": 400,
+   "hard_days": 0.1896,
+   "strong_riders": -0.0244
+  },
+  {
+   "per_km": 0,
+   "guarantee": 425,
+   "hard_days": 0.1284,
+   "strong_riders": -0.0302
+  },
+  {
+   "per_km": 0,
+   "guarantee": 450,
+   "hard_days": 0.1053,
+   "strong_riders": -0.037
+  },
+  {
+   "per_km": 0,
+   "guarantee": 475,
+   "hard_days": 0.0954,
+   "strong_riders": -0.0445
+  },
+  {
+   "per_km": 0,
+   "guarantee": 500,
+   "hard_days": 0.0888,
+   "strong_riders": -0.0527
+  },
+  {
+   "per_km": 1,
+   "guarantee": 0,
+   "hard_days": 0.2238,
+   "strong_riders": -0.0075
+  },
+  {
+   "per_km": 1,
+   "guarantee": 300,
+   "hard_days": 0.2283,
+   "strong_riders": -0.0135
+  },
+  {
+   "per_km": 1,
+   "guarantee": 325,
+   "hard_days": 0.2305,
+   "strong_riders": -0.0165
+  },
+  {
+   "per_km": 1,
+   "guarantee": 350,
+   "hard_days": 0.233,
+   "strong_riders": -0.0202
+  },
+  {
+   "per_km": 1,
+   "guarantee": 375,
+   "hard_days": 0.2351,
+   "strong_riders": -0.0245
+  },
+  {
+   "per_km": 1,
+   "guarantee": 400,
+   "hard_days": 0.1845,
+   "strong_riders": -0.0295
+  },
+  {
+   "per_km": 1,
+   "guarantee": 425,
+   "hard_days": 0.1228,
+   "strong_riders": -0.0352
+  },
+  {
+   "per_km": 1,
+   "guarantee": 450,
+   "hard_days": 0.1013,
+   "strong_riders": -0.0416
+  },
+  {
+   "per_km": 1,
+   "guarantee": 475,
+   "hard_days": 0.0917,
+   "strong_riders": -0.0489
+  },
+  {
+   "per_km": 1,
+   "guarantee": 500,
+   "hard_days": 0.0853,
+   "strong_riders": -0.0569
+  },
+  {
+   "per_km": 2,
+   "guarantee": 0,
+   "hard_days": 0.2243,
+   "strong_riders": -0.015
+  },
+  {
+   "per_km": 2,
+   "guarantee": 300,
+   "hard_days": 0.2302,
+   "strong_riders": -0.02
+  },
+  {
+   "per_km": 2,
+   "guarantee": 325,
+   "hard_days": 0.2307,
+   "strong_riders": -0.0227
+  },
+  {
+   "per_km": 2,
+   "guarantee": 350,
+   "hard_days": 0.2309,
+   "strong_riders": -0.0262
+  },
+  {
+   "per_km": 2,
+   "guarantee": 375,
+   "hard_days": 0.2304,
+   "strong_riders": -0.0302
+  },
+  {
+   "per_km": 2,
+   "guarantee": 400,
+   "hard_days": 0.1761,
+   "strong_riders": -0.035
+  },
+  {
+   "per_km": 2,
+   "guarantee": 425,
+   "hard_days": 0.1134,
+   "strong_riders": -0.0405
+  },
+  {
+   "per_km": 2,
+   "guarantee": 450,
+   "hard_days": 0.0931,
+   "strong_riders": -0.0467
+  },
+  {
+   "per_km": 2,
+   "guarantee": 475,
+   "hard_days": 0.0854,
+   "strong_riders": -0.0537
+  },
+  {
+   "per_km": 2,
+   "guarantee": 500,
+   "hard_days": 0.08,
+   "strong_riders": -0.0616
+  },
+  {
+   "per_km": 3,
+   "guarantee": 0,
+   "hard_days": 0.2163,
+   "strong_riders": -0.0225
+  },
+  {
+   "per_km": 3,
+   "guarantee": 300,
+   "hard_days": 0.2194,
+   "strong_riders": -0.0268
+  },
+  {
+   "per_km": 3,
+   "guarantee": 325,
+   "hard_days": 0.2208,
+   "strong_riders": -0.0294
+  },
+  {
+   "per_km": 3,
+   "guarantee": 350,
+   "hard_days": 0.2222,
+   "strong_riders": -0.0325
+  },
+  {
+   "per_km": 3,
+   "guarantee": 375,
+   "hard_days": 0.2225,
+   "strong_riders": -0.0363
+  },
+  {
+   "per_km": 3,
+   "guarantee": 400,
+   "hard_days": 0.1693,
+   "strong_riders": -0.0409
+  },
+  {
+   "per_km": 3,
+   "guarantee": 425,
+   "hard_days": 0.1074,
+   "strong_riders": -0.0461
+  },
+  {
+   "per_km": 3,
+   "guarantee": 450,
+   "hard_days": 0.0876,
+   "strong_riders": -0.0521
+  },
+  {
+   "per_km": 3,
+   "guarantee": 475,
+   "hard_days": 0.0798,
+   "strong_riders": -0.0589
+  },
+  {
+   "per_km": 3,
+   "guarantee": 500,
+   "hard_days": 0.0751,
+   "strong_riders": -0.0666
+  },
+  {
+   "per_km": 4,
+   "guarantee": 0,
+   "hard_days": 0.208,
+   "strong_riders": -0.03
+  },
+  {
+   "per_km": 4,
+   "guarantee": 300,
+   "hard_days": 0.2096,
+   "strong_riders": -0.0339
+  },
+  {
+   "per_km": 4,
+   "guarantee": 325,
+   "hard_days": 0.2107,
+   "strong_riders": -0.0362
+  },
+  {
+   "per_km": 4,
+   "guarantee": 350,
+   "hard_days": 0.2118,
+   "strong_riders": -0.0392
+  },
+  {
+   "per_km": 4,
+   "guarantee": 375,
+   "hard_days": 0.2124,
+   "strong_riders": -0.0428
+  },
+  {
+   "per_km": 4,
+   "guarantee": 400,
+   "hard_days": 0.1589,
+   "strong_riders": -0.0471
+  },
+  {
+   "per_km": 4,
+   "guarantee": 425,
+   "hard_days": 0.0979,
+   "strong_riders": -0.0521
+  },
+  {
+   "per_km": 4,
+   "guarantee": 450,
+   "hard_days": 0.0813,
+   "strong_riders": -0.0579
+  },
+  {
+   "per_km": 4,
+   "guarantee": 475,
+   "hard_days": 0.0749,
+   "strong_riders": -0.0645
+  },
+  {
+   "per_km": 4,
+   "guarantee": 500,
+   "hard_days": 0.0722,
+   "strong_riders": -0.0721
+  },
+  {
+   "per_km": 5,
+   "guarantee": 0,
+   "hard_days": 0.1988,
+   "strong_riders": -0.0375
+  },
+  {
+   "per_km": 5,
+   "guarantee": 300,
+   "hard_days": 0.2004,
+   "strong_riders": -0.041
+  },
+  {
+   "per_km": 5,
+   "guarantee": 325,
+   "hard_days": 0.2011,
+   "strong_riders": -0.0432
+  },
+  {
+   "per_km": 5,
+   "guarantee": 350,
+   "hard_days": 0.2019,
+   "strong_riders": -0.046
+  },
+  {
+   "per_km": 5,
+   "guarantee": 375,
+   "hard_days": 0.2026,
+   "strong_riders": -0.0495
+  },
+  {
+   "per_km": 5,
+   "guarantee": 400,
+   "hard_days": 0.1494,
+   "strong_riders": -0.0536
+  },
+  {
+   "per_km": 5,
+   "guarantee": 425,
+   "hard_days": 0.0909,
+   "strong_riders": -0.0585
+  },
+  {
+   "per_km": 5,
+   "guarantee": 450,
+   "hard_days": 0.0753,
+   "strong_riders": -0.0641
+  },
+  {
+   "per_km": 5,
+   "guarantee": 475,
+   "hard_days": 0.0712,
+   "strong_riders": -0.0705
+  },
+  {
+   "per_km": 5,
+   "guarantee": 500,
+   "hard_days": 0.0692,
+   "strong_riders": -0.0779
+  },
+  {
+   "per_km": 6,
+   "guarantee": 0,
+   "hard_days": 0.1914,
+   "strong_riders": -0.0451
+  },
+  {
+   "per_km": 6,
+   "guarantee": 300,
+   "hard_days": 0.1924,
+   "strong_riders": -0.0482
+  },
+  {
+   "per_km": 6,
+   "guarantee": 325,
+   "hard_days": 0.1934,
+   "strong_riders": -0.0503
+  },
+  {
+   "per_km": 6,
+   "guarantee": 350,
+   "hard_days": 0.1951,
+   "strong_riders": -0.053
+  },
+  {
+   "per_km": 6,
+   "guarantee": 375,
+   "hard_days": 0.1953,
+   "strong_riders": -0.0563
+  },
+  {
+   "per_km": 6,
+   "guarantee": 400,
+   "hard_days": 0.1411,
+   "strong_riders": -0.0603
+  },
+  {
+   "per_km": 6,
+   "guarantee": 425,
+   "hard_days": 0.0841,
+   "strong_riders": -0.065
+  },
+  {
+   "per_km": 6,
+   "guarantee": 450,
+   "hard_days": 0.0699,
+   "strong_riders": -0.0705
+  },
+  {
+   "per_km": 6,
+   "guarantee": 475,
+   "hard_days": 0.0668,
+   "strong_riders": -0.0768
+  },
+  {
+   "per_km": 6,
+   "guarantee": 500,
+   "hard_days": 0.0657,
+   "strong_riders": -0.084
+  },
+  {
+   "per_km": 8,
+   "guarantee": 0,
+   "hard_days": 0.1813,
+   "strong_riders": -0.0601
+  },
+  {
+   "per_km": 8,
+   "guarantee": 300,
+   "hard_days": 0.1826,
+   "strong_riders": -0.0628
+  },
+  {
+   "per_km": 8,
+   "guarantee": 325,
+   "hard_days": 0.1836,
+   "strong_riders": -0.0647
+  },
+  {
+   "per_km": 8,
+   "guarantee": 350,
+   "hard_days": 0.1847,
+   "strong_riders": -0.0672
+  },
+  {
+   "per_km": 8,
+   "guarantee": 375,
+   "hard_days": 0.1858,
+   "strong_riders": -0.0703
+  },
+  {
+   "per_km": 8,
+   "guarantee": 400,
+   "hard_days": 0.1278,
+   "strong_riders": -0.0741
+  },
+  {
+   "per_km": 8,
+   "guarantee": 425,
+   "hard_days": 0.0732,
+   "strong_riders": -0.0786
+  },
+  {
+   "per_km": 8,
+   "guarantee": 450,
+   "hard_days": 0.0631,
+   "strong_riders": -0.0839
+  },
+  {
+   "per_km": 8,
+   "guarantee": 475,
+   "hard_days": 0.063,
+   "strong_riders": -0.09
+  },
+  {
+   "per_km": 8,
+   "guarantee": 500,
+   "hard_days": 0.0641,
+   "strong_riders": -0.097
+  }
+ ],
+ "rent": {
+  "weeks": 10622,
+  "days_worked": {
+   "1": 0.155,
+   "2": 0.067,
+   "3": 0.069,
+   "4": 0.083,
+   "5": 0.133,
+   "6": 0.209,
+   "7": 0.283
+  },
+  "break_even_km_a_week": 729,
+  "weeks_past_break_even": 0.004,
+  "daily_rent_cheaper": 0.508,
+  "rent_over_half_of_pay": {
+   "weekly": 0.578,
+   "daily": 0.463
+  },
+  "same_income_day_rate": 381
+ }
+}
