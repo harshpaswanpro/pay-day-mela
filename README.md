@@ -1,5 +1,7 @@
 # Pay Day Mela
 
+> **Which pay plan is fairest to delivery riders?** A daily minimum gives 54% fewer bad-pay days for the same total cost.
+
 **Give delivery riders 54% fewer bad-pay days, for the same total cost.** This tool tests ways to pay riders on real working days, before anyone's pay changes.
 
 **[Walk into the fair](https://harshpaswanpro.github.io/pay-day-mela/)**
@@ -85,3 +87,5 @@ Change the rates in `config.yml` to match your city. `reports/pay_plan_pack.xlsx
 | `docs/index.html` | the 3D page, one file, no libraries |
 
 Built with AI assistance. Code is under the MIT licence.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
